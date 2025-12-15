@@ -1,0 +1,9 @@
+# CV Generator - Python Requirements
+# No se requieren dependencias externas de Python
+# El sistema usa solo la biblioteca estándar de Python 3.6+
+
+# Para compilar a PDF necesitas:
+# - pdflatex (TeX Live)
+#   Ubuntu/Debian: sudo apt-get install texlive-latex-base texlive-latex-extra
+#   macOS: brew install basictex
+#   Windows: Descarga MiKTeX o TeX Live

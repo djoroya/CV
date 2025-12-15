@@ -1,0 +1,234 @@
+{
+  "personal_info": {
+    "full_name": "Deyviss Jesús Oroya Villalta",
+    "date_of_birth": "1993-10-07",
+    "address": {
+      "street": "Barrio Txabarri nº5",
+      "area": "Costera/Opellora",
+      "province": "Álava",
+      "postal_code": "01477",
+      "country": "Spain"
+    },
+    "contact": {
+      "phone": "685253694",
+      "email": "djoroya@gmail.com"
+    },
+    "languages": [
+      { "language": "Spanish", "level": "C2 - Native" },
+      { "language": "English", "level": "B2" }
+    ]
+  },
+
+  "professional_summary": {
+    "title": "Ingeniero en Simulaciones, IA y Software",
+    "years_experience": 9,
+    "description": "Ingeniero en Simulaciones y Modelado Computacional con especialización en inteligencia artificial, métodos numéricos y desarrollo de software. Amplia experiencia en proyectos académicos e industriales, construcción de soluciones end-to-end, automatización, desarrollo backend/frontend y despliegue en producción."
+  },
+
+  "skills": {
+    "programming_languages": [
+      "Python",
+      "MATLAB",
+      "Octave",
+      "JavaScript",
+      "Bash",
+      "Fortran",
+      "Java",
+      "SQL (DB2)",
+      "RPG III",
+      "CL"
+    ],
+    "data_and_ai": [
+      "NumPy",
+      "SciPy",
+      "Pandas",
+      "PyTorch",
+      "Machine Learning",
+      "Optimización Numérica",
+      "Control Predictivo",
+      "Redes Neuronales"
+    ],
+    "simulation_and_modeling": [
+      "Modelado matemático de procesos industriales",
+      "Dinámica molecular",
+      "Elementos Finitos (FEM)",
+      "Simulación atómica (SIESTA)",
+      "Optimización con CasADi",
+      "DyCon Toolbox"
+    ],
+    "backend_frontend": [
+      "Flask",
+      "Django",
+      "React",
+      "HTML",
+      "CSS",
+      "WordPress",
+      "Jekyll",
+      "Reveal.js"
+    ],
+    "devops_and_infrastructure": [
+      "Docker",
+      "VPS",
+      "CI/CD",
+      "Git",
+      "GitHub",
+      "Linux"
+    ],
+    "engineering_tools": [
+      "Simulink",
+      "FreeCAD",
+      "Salome-Meca",
+      "PrepoMax",
+      "Gmsh",
+      "Calculix",
+      "LAMMPS"
+    ]
+  },
+
+  "work_experience": [
+    {
+      "role": "Ingeniero de Simulaciones",
+      "company": "Advanced Material Simulation",
+      "location": "Bilbao, Spain",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "technologies": ["Python", "MATLAB", "Octave", "LAMMPS", "Calculix", "React"],
+      "responsibilities": [
+        "Desarrollo de modelos de dinámica molecular y FEM",
+        "Construcción de interfaces web para usuarios no expertos",
+        "Desarrollo backend y frontend de herramientas de simulación"
+      ]
+    },
+    {
+      "role": "Ingeniero de Simulaciones",
+      "company": "Universidad de Deusto",
+      "location": "Bilbao, Spain",
+      "start_date": "2021-01",
+      "end_date": "2022-12",
+      "technologies": ["Python", "MATLAB", "Bash"],
+      "responsibilities": [
+        "Modelado de sistemas de acuaponia e hidroponia",
+        "Implementación de control predictivo",
+        "Optimización energética en invernaderos",
+        "Modelado de celdas de combustible y sistemas térmicos"
+      ]
+    },
+    {
+      "role": "Ingeniero de Simulaciones",
+      "company": "Chair of Computational Mathematics - Universidad de Deusto",
+      "location": "Bilbao, Spain",
+      "start_date": "2018-09",
+      "end_date": "2020-12",
+      "technologies": ["Python", "MATLAB", "JavaScript", "Bash"],
+      "responsibilities": [
+        "Desarrollo del framework DyCon Toolbox",
+        "Algoritmos de control óptimo no lineal",
+        "Implementación de redes neuronales para control",
+        "Mantenimiento de documentación y plataformas web"
+      ]
+    },
+    {
+      "role": "Ingeniero de Simulaciones",
+      "company": "DeustoTech Mobility",
+      "location": "Bilbao, Spain",
+      "start_date": "2018-01",
+      "end_date": "2019-03",
+      "technologies": ["MATLAB", "Java", "JavaScript"],
+      "responsibilities": [
+        "Desarrollo del framework Navindoor",
+        "Interfaces gráficas y CLI",
+        "Documentación web del software"
+      ]
+    },
+    {
+      "role": "Programador Backend",
+      "company": "Liberty Seguros (Accenture Tecnilogica)",
+      "location": "Bilbao, Spain",
+      "start_date": "2017-02",
+      "end_date": "2017-12",
+      "technologies": ["SQL DB2", "RPG III", "CL"],
+      "responsibilities": [
+        "Desarrollo backend en AS/400",
+        "Gestión de proyectos y documentación de código"
+      ]
+    },
+    {
+      "role": "Investigador en Física del Estado Sólido",
+      "company": "SIMUNE Atomistic Simulations",
+      "location": "Donostia, Spain",
+      "start_date": "2015-07",
+      "end_date": "2016-07",
+      "technologies": ["Python", "Fortran", "Bash"],
+      "responsibilities": [
+        "Simulación atómica con SIESTA",
+        "Optimización de bases atómicas",
+        "Creación de tutoriales y soporte técnico"
+      ]
+    }
+  ],
+
+  "education": [
+    {
+      "degree": "Máster Universitario en Ingeniería Computacional y Sistemas Inteligentes",
+      "institution": "Universidad del País Vasco",
+      "location": "Donostia, Spain",
+      "start_year": 2017,
+      "end_year": 2020,
+      "focus": [
+        "Inteligencia Artificial",
+        "Big Data",
+        "Data Science",
+        "Control Inteligente",
+        "Computación Científica"
+      ]
+    },
+    {
+      "degree": "Grado en Física",
+      "institution": "Universidad del País Vasco",
+      "location": "Leioa, Spain",
+      "start_year": 2013,
+      "end_year": 2016,
+      "focus": [
+        "Física Computacional",
+        "Simulaciones Atómicas",
+        "Modelado Numérico"
+      ]
+    }
+  ],
+
+  "publications": [
+    {
+      "title": "Energy Management System for a Residential Positive Energy District Based on Fuzzy Logic Approach",
+      "journal": "Smart Cities",
+      "year": 2024,
+      "doi": "10.3390/smartcities7040070"
+    },
+    {
+      "title": "Selective harmonic elimination via optimal control",
+      "journal": "Applied Mathematics & Optimization",
+      "year": 2021,
+      "doi": "10.1007/s00245-022-09917-5"
+    },
+    {
+      "title": "Navindoor: Plataforma de simulación para sistemas de localización",
+      "year": 2019
+    }
+  ],
+
+  "projects": [
+    "DyCon",
+    "Navindoor",
+    "HortiMED",
+    "AGRO-SOFC",
+    "DIMAT",
+    "CONVADP",
+    "PIBA-BLUE"
+  ],
+
+  "repositories_and_links": [
+    "https://github.com/DeustoTech/DyCon-toolbox",
+    "https://github.com/DeustoTech/navindoor-code",
+    "https://github.com/DeustoTech/HortiMED-Modelling-Platform",
+    "https://github.com/DeustoTech/KPI-Simulation-AGROSOFC"
+  ]
+}
