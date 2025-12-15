@@ -40,13 +40,30 @@ class PersonalInfoSection(BaseSection):
 % ENCABEZADO PROFESIONAL
 % ============================================
 
-\\begin{{center}}
+\\begin{{minipage}}[c]{{0.75\\textwidth}}
+\\vspace{{0.5cm}}
     {{\\Huge\\color{{primarycolor}}\\textbf{{{name}}}}}
     \\\\[0.3em]
     {{\\Large\\color{{secondarycolor}}{title}}}
     \\\\[0.2em]
     {{\\color{{darkgray}}\\textit{{{years_exp} años de experiencia}}}}
-\\end{{center}}
+\\end{{minipage}}
+\\hfill
+\\begin{{minipage}}[c]{{0.20\\textwidth}}
+\\begin{{flushright}}
+\\begin{{tikzpicture}}
+    \\node[circle,
+          minimum size=3cm,
+          path picture={{
+              \\node at (path picture bounding box.center){{
+                  \\includegraphics[width=3cm]{{photo.png}}
+              }};
+          }},
+          draw=primarycolor,
+          line width=2pt] {{}};
+\\end{{tikzpicture}}
+\\end{{flushright}}
+\\end{{minipage}}
 
 \\vspace{{0.5em}}
 

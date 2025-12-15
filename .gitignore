@@ -14,6 +14,7 @@ CVs/*.aux
 CVs/*.log
 CVs/*.out
 CVs/*.synctex.gz
+!CVs/photo.png
 
 # Python
 __pycache__/

@@ -73,6 +73,7 @@ class CVGenerator:
 \usepackage{tikz}
 \usepackage{tcolorbox}
 \tcbuselibrary{skins,breakable}
+\usepackage{graphicx}
 
 % Definir colores profesionales
 \definecolor{primarycolor}{RGB}{0, 102, 204}      % Azul profesional
@@ -80,6 +81,14 @@ class CVGenerator:
 \definecolor{accentcolor}{RGB}{230, 126, 34}      % Naranja acento
 \definecolor{lightgray}{RGB}{242, 242, 242}       % Gris claro para fondos
 \definecolor{darkgray}{RGB}{100, 100, 100}        % Gris para texto secundario
+
+% Colores para categorías de habilidades
+\definecolor{blue}{RGB}{68, 114, 196}             % Lenguajes de programación
+\definecolor{purple}{RGB}{112, 48, 160}           % Data Science e IA
+\definecolor{teal}{RGB}{0, 176, 176}              % Simulación y Modelado
+\definecolor{orange}{RGB}{230, 126, 34}           % Backend/Frontend
+\definecolor{green}{RGB}{76, 175, 80}             % DevOps
+\definecolor{red}{RGB}{220, 57, 18}               % Herramientas
 
 % Configuración de hyperref
 \hypersetup{
@@ -167,6 +176,22 @@ class CVGenerator:
             text=accentcolor,
             font=\small\bfseries
         ] (tag) {#1};
+    }%
+}
+
+% Comando para tags con color personalizado (para nube de habilidades)
+\newcommand{\skilltagcolor}[2]{%
+    \tikz[baseline=(tag.base)]{
+        \node[
+            rectangle,
+            fill=#1!15,
+            draw=#1,
+            rounded corners=2pt,
+            inner sep=3pt,
+            inner ysep=2pt,
+            text=#1,
+            font=\small\bfseries
+        ] (tag) {#2};
     }%
 }
 
@@ -276,9 +301,10 @@ class CVGenerator:
         Returns:
             self: Para encadenar métodos
         """
-        from .sections import LanguagesSection
+        from .sections import LanguagesSection, ProfileChartSection
         
         self.add_section(PersonalInfoSection)
+        self.add_section(ProfileChartSection)
         self.add_section(ExperienceSection)
         self.add_section(EducationSection)
         self.add_section(SkillsSection)

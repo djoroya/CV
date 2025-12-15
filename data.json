@@ -15,15 +15,39 @@
     },
     "languages": [
       { "language": "Spanish", "level": "C2 - Native" },
-      { "language": "English", "level": "B2" }
+      { "language": "English", "level": "B2 - Professional working proficiency in technical environments" }
     ]
   },
 
   "professional_summary": {
     "title": "Ingeniero en Simulaciones, IA y Software",
     "years_experience": 9,
-    "description": "Ingeniero en Simulaciones y Modelado Computacional con especialización en inteligencia artificial, métodos numéricos y desarrollo de software. Amplia experiencia en proyectos académicos e industriales, construcción de soluciones end-to-end, automatización, desarrollo backend/frontend y despliegue en producción."
+    "description": "Ingeniero especializado en simulación computacional, inteligencia artificial y desarrollo de software científico. Experiencia demostrada en el diseño e implementación de modelos numéricos complejos y su transformación en soluciones software robustas, escalables y orientadas a usuario final. Perfil híbrido con fuerte base científica y enfoque práctico en sistemas en producción."
   },
+
+  "professional_profile": {
+    "scientist": 30,
+    "fullstack": 35,
+    "data_engineer": 35
+  },
+
+  "star_projects": [
+    {
+      "name": "DyCon Toolbox",
+      "description": "Framework de control óptimo para EDPs",
+      "icon": "$\\star$"
+    },
+    {
+      "name": "HortiMED",
+      "description": "Plataforma de simulación agrícola inteligente",
+      "icon": "$\\star$"
+    },
+    {
+      "name": "AGRO-SOFC",
+      "description": "Modelado de celdas de combustible",
+      "icon": "$\\star$"
+    }
+  ],
 
   "skills": {
     "programming_languages": [
@@ -43,10 +67,10 @@
       "SciPy",
       "Pandas",
       "PyTorch",
-      "Machine Learning",
+      "Machine Learning aplicado",
       "Optimización Numérica",
       "Control Predictivo",
-      "Redes Neuronales"
+      "Redes Neuronales para sistemas dinámicos"
     ],
     "simulation_and_modeling": [
       "Modelado matemático de procesos industriales",
@@ -54,7 +78,7 @@
       "Elementos Finitos (FEM)",
       "Simulación atómica (SIESTA)",
       "Optimización con CasADi",
-      "DyCon Toolbox"
+      "Diseño y mantenimiento de frameworks científicos (DyCon Toolbox)"
     ],
     "backend_frontend": [
       "Flask",
@@ -68,7 +92,7 @@
     ],
     "devops_and_infrastructure": [
       "Docker",
-      "VPS",
+      "Despliegue y gestión de VPS",
       "CI/CD",
       "Git",
       "GitHub",
@@ -94,9 +118,9 @@
       "end_date": "Present",
       "technologies": ["Python", "MATLAB", "Octave", "LAMMPS", "Calculix", "React"],
       "responsibilities": [
-        "Desarrollo de modelos de dinámica molecular y FEM",
-        "Construcción de interfaces web para usuarios no expertos",
-        "Desarrollo backend y frontend de herramientas de simulación"
+        "Desarrollo y validación de modelos avanzados de dinámica molecular y elementos finitos para aplicaciones industriales",
+        "Diseño de interfaces web intuitivas que permiten a usuarios no expertos ejecutar simulaciones complejas",
+        "Implementación end-to-end de herramientas de simulación, desde el backend numérico hasta el frontend y su despliegue"
       ]
     },
     {
@@ -107,10 +131,9 @@
       "end_date": "2022-12",
       "technologies": ["Python", "MATLAB", "Bash"],
       "responsibilities": [
-        "Modelado de sistemas de acuaponia e hidroponia",
-        "Implementación de control predictivo",
-        "Optimización energética en invernaderos",
-        "Modelado de celdas de combustible y sistemas térmicos"
+        "Modelado y simulación de sistemas de acuaponia e hidroponia con enfoque en eficiencia energética",
+        "Implementación de estrategias de control predictivo para optimización de recursos",
+        "Análisis y optimización energética de invernaderos y sistemas térmicos complejos"
       ]
     },
     {
@@ -121,10 +144,10 @@
       "end_date": "2020-12",
       "technologies": ["Python", "MATLAB", "JavaScript", "Bash"],
       "responsibilities": [
-        "Desarrollo del framework DyCon Toolbox",
-        "Algoritmos de control óptimo no lineal",
-        "Implementación de redes neuronales para control",
-        "Mantenimiento de documentación y plataformas web"
+        "Diseño y desarrollo del framework científico DyCon Toolbox para control óptimo",
+        "Implementación de algoritmos avanzados de control óptimo no lineal",
+        "Aplicación de redes neuronales a problemas de control dinámico",
+        "Mantenimiento de documentación técnica y plataformas web asociadas"
       ]
     },
     {
@@ -135,9 +158,9 @@
       "end_date": "2019-03",
       "technologies": ["MATLAB", "Java", "JavaScript"],
       "responsibilities": [
-        "Desarrollo del framework Navindoor",
-        "Interfaces gráficas y CLI",
-        "Documentación web del software"
+        "Desarrollo del framework Navindoor para simulación de sistemas de localización",
+        "Creación de interfaces gráficas y herramientas CLI para usuarios técnicos",
+        "Elaboración de documentación web orientada a desarrolladores y usuarios finales"
       ]
     },
     {
@@ -148,8 +171,8 @@
       "end_date": "2017-12",
       "technologies": ["SQL DB2", "RPG III", "CL"],
       "responsibilities": [
-        "Desarrollo backend en AS/400",
-        "Gestión de proyectos y documentación de código"
+        "Desarrollo y mantenimiento de backend en entornos AS/400",
+        "Participación en la gestión de proyectos y mejora de la calidad del código y su documentación"
       ]
     },
     {
@@ -160,9 +183,9 @@
       "end_date": "2016-07",
       "technologies": ["Python", "Fortran", "Bash"],
       "responsibilities": [
-        "Simulación atómica con SIESTA",
-        "Optimización de bases atómicas",
-        "Creación de tutoriales y soporte técnico"
+        "Simulación atómica mediante SIESTA para el estudio de materiales",
+        "Optimización de bases atómicas y flujos de cálculo",
+        "Creación de tutoriales técnicos y soporte a usuarios del software"
       ]
     }
   ],
